@@ -1,0 +1,88 @@
+body{
+    margin:0px;
+}
+nav{
+    margin-top:5px;
+    display:inline-block;
+    width:99dvw;
+    height:7dvh;
+    background-color:black;
+    color:white;
+    padding:0px;
+    border-radius: 5px;
+}
+.heading{
+    margin:0px;
+    display:inline;
+    padding:10px;
+}
+ol{
+    display:inline;
+    margin-left:50dvw;
+    margin-top:auto;
+    margin-bottom: auto;
+    text-align: center;
+
+}
+li{
+    display:inline;
+    margin-left: 1dvw;
+    padding:0px;
+}
+a{
+    text-decoration:none;
+    color:white;
+}
+.search-bar{
+    width:70dvw;
+    height:5dvh;
+    margin-top:20px;
+    margin-left:15dvw;
+}
+input placeholder{
+    color:black;
+}
+.Div-Main{
+    text-align: center;
+
+}
+.container{
+    height:35dvh;
+    width:13dvw;
+    background-color: white;
+    /* margin-left: 400px; */
+    margin-top:70px;
+    display:inline-block;
+    border: 5px solid black;
+}
+.pic{
+    height:75%;
+    background-color: brown;
+}
+.para{
+    display:inline;
+}
+.container:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+
+}
+.About{
+    text-align: center;
+    margin:40px;
+}
+.para1{
+    padding:20px;
+}
+.contact{
+    text-align: center;
+    margin:0px;
+}
+footer{
+    background-color: black;
+    color:white;
+}
+p{
+    display:inline
+}
